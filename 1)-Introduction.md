@@ -1,5 +1,3 @@
-# Introduction
-
 A while back I came up with a Pure Data script to turn a wireless Xbox 360 controller in to a midi controller and I started thinking about whether I could do a similar thing but map my wireless Xbox 360 DJ Hero controller via Pure Data so that I could use it to control Traktor DJ. It turns out you kind of can....
 
 This solution uses a combination of a Pure Data (extended) script, LoopMIDI, and a custom Traktor mapping to map the midi outputs from Pure Data to the various controls in Traktor. There may be better solutions but hey this is mine.
