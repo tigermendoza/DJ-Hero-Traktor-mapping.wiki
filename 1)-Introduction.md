@@ -10,3 +10,6 @@ Coming soon
 
 ## Disclaimer:
 These files are distributed for FREE and 100% WITHOUT WARRANTY. Please ensure that before you using these files with Traktor you back up your current settings first! AND YES I MEAN THAT!!!!
+
+## Credits:
+Script and mapping created by Ian De Quadros under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.](http://creativecommons.org/licenses/by-nc-sa/4.0/)
