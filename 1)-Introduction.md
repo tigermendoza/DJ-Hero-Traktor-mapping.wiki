@@ -3,7 +3,7 @@ A while back I came up with [a Pure Data script to turn a wireless Xbox 360 cont
 This solution uses a combination of a Pure Data (extended) script, LoopMIDI, and a custom Traktor mapping to map the midi outputs from Pure Data to the various controls in Traktor. There may be better solutions but hey this is mine.
 
 ## Demo video
-Coming soon
+https://www.youtube.com/watch?v=bwMJmQDGauA
 
 ## Latest Version: 
 0.9 (25/03/18)
