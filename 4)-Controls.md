@@ -1,4 +1,4 @@
-# DJ Hero mappings
+# DJ Hero controller mappings
 ## With Platter ("TM Xbox DJ Hero platter.pd" file)
 * A / Green Button: Play / Pause
 * B / Red: Activate Platter
